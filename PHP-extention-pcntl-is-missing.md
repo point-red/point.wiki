@@ -1,0 +1,1 @@
+if you are using windows environment and found this error, you can use command "composer install --ignore-platform-reqs"
